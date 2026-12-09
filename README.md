@@ -13,8 +13,8 @@ Dynamic equations, path planning, and the SimMechanics model are provided.
 ## How to run
 Open the Simscape model in MATLAB/Simulink and press Run. <!-- confirm: model file name and MATLAB version -->
 
-![My Image](https://github.com/atiyeh2016/Six-Legged-Robot/blob/main/SimmechanicsModelling.png)
-![My Image](https://github.com/atiyeh2016/Six-Legged-Robot/blob/main/SimmechanicsModel.png)
+![My Image](https://github.com/a-karimipour/Six-Legged-Robot/blob/main/SimmechanicsModelling.png)
+![My Image](https://github.com/a-karimipour/Six-Legged-Robot/blob/main/SimmechanicsModel.png)
 
 
 
