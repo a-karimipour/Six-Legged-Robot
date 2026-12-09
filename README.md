@@ -11,7 +11,10 @@ Published as: A. Karimi Pour, M. Malekdoost, S. H. Sadati. *Control of a six-leg
 Dynamic equations, path planning, and the SimMechanics model are provided.
 
 ## How to run
-Open the Simscape model in MATLAB/Simulink and press Run. <!-- confirm: model file name and MATLAB version -->
+1. Run `main.m`. It computes the leg trajectories and the lookup tables for the controller (needs the Symbolic Math Toolbox).
+2. Open `SimmechanicsModel.mdl` and press Run.
+
+Made with an older MATLAB release (first-generation SimMechanics); newer releases may ask to update the model.
 
 ![My Image](https://github.com/a-karimipour/Six-Legged-Robot/blob/main/SimmechanicsModelling.png)
 ![My Image](https://github.com/a-karimipour/Six-Legged-Robot/blob/main/SimmechanicsModel.png)
